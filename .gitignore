@@ -1,0 +1,46 @@
+# ── Build dependencies (NEVER commit) ───────────────────────
+node_modules/
+
+# ── App-managed / secret-bearing config dirs ──────────────
+# These live in ~/.config and are managed by their own apps,
+# NOT symlinked via stow or tracked here.
+configs/.config/gh/
+configs/.config/gsconnect/
+configs/.config/github-copilot/
+configs/.config/turso/
+configs/.config/exercism/
+configs/.config/chromium/
+configs/.config/aider/
+configs/.config/configstore/
+configs/.config/yarn/
+configs/.config/htop/
+configs/.config/neofetch/
+configs/.config/pamac/
+configs/.config/rtx/
+
+# ── Machine-local / auto-generated files ───────────────────
+configs/.config/dconf/
+configs/.config/ibus/
+configs/.config/manjaro/
+configs/.config/mimeapps.list
+configs/.config/monitors.xml
+configs/.config/monitors.xml~
+configs/.config/user-dirs.dirs
+configs/.config/user-dirs.locale
+configs/.config/xdg-terminals.list
+configs/.config/.gsd-keyboard.settings-ported
+configs/.config/pavucontrol.ini
+configs/.config/hypr/wallpapers/
+configs/.config/nvim/lua/ai_local.lua
+
+# ── Editor / misc ──────────────────────────────────────────
+JetBrains/
+.idea/
+ookla/
+~
+.aider*
+.claude/settings.local.json
+*.bak
+*.bak.*
+__pycache__/
+todo.org
